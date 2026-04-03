@@ -67,8 +67,10 @@ cp frontend/.env.example frontend/.env
 4. Run the apps:
 
 ```bash
-cd backend && npm run dev
-cd frontend && npm run dev
+cd backend && npm install
+npm run dev:node
+cd ../frontend && npm install
+npm run dev
 ```
 
 ## API Endpoints

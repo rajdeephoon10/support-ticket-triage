@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support Ticket Triage</title>
+    <style>
+      :root {
+        color: #e2e8f0;
+        background:
+          radial-gradient(circle at top left, rgba(245, 158, 11, 0.15), transparent 30%),
+          radial-gradient(circle at bottom right, rgba(52, 211, 153, 0.12), transparent 28%),
+          linear-gradient(180deg, #05131f 0%, #081a28 100%);
+        font-family: "Avenir Next", "Segoe UI", sans-serif;
+      }
+
+      body {
+        margin: 0;
+        min-width: 320px;
+        min-height: 100vh;
+        background: #08111f;
+      }
+
+      #root {
+        min-height: 100vh;
+      }
+
+      .boot-screen {
+        display: flex;
+        min-height: 100vh;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+
+      .boot-card {
+        width: min(560px, 100%);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 28px;
+        background: rgba(8, 17, 31, 0.82);
+        box-shadow: 0 30px 80px rgba(14, 165, 233, 0.12);
+        padding: 32px;
+      }
+
+      .boot-kicker {
+        margin: 0;
+        color: #6ee7b7;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.28em;
+        text-transform: uppercase;
+      }
+
+      .boot-title {
+        margin: 18px 0 12px;
+        color: #f8fafc;
+        font-size: clamp(36px, 5vw, 54px);
+        font-weight: 700;
+        line-height: 0.95;
+      }
+
+      .boot-copy {
+        margin: 0;
+        color: #94a3b8;
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      .boot-row {
+        margin-top: 28px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        color: #cbd5e1;
+        font-size: 14px;
+      }
+
+      .boot-spinner {
+        width: 18px;
+        height: 18px;
+        border-radius: 999px;
+        border: 2px solid rgba(255, 255, 255, 0.16);
+        border-top-color: #f59e0b;
+        animation: spin 0.8s linear infinite;
+      }
+
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-screen">
+        <div class="boot-card">
+          <p class="boot-kicker">Support Ops</p>
+          <h1 class="boot-title">Ticket triage is starting up</h1>
+          <p class="boot-copy">
+            Loading the dashboard, local NLP analyzer, and latest support ticket view.
+          </p>
+          <div class="boot-row">
+            <div class="boot-spinner"></div>
+            <span>Preparing the interface...</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
